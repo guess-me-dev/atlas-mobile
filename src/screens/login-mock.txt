@@ -1,0 +1,3 @@
+Login mock screen (prototype only)
+
+Fictional layout notes for a login screen that was never implemented.

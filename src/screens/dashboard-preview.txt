@@ -1,0 +1,3 @@
+Dashboard preview screen (mock only)
+
+This file is a placeholder for a UI sketch. No production data or credentials are represented here.
